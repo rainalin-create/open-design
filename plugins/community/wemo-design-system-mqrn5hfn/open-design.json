@@ -1,0 +1,22 @@
+{
+  "$schema": "https://open-design.ai/schemas/plugin.v1.json",
+  "specVersion": "1.0.0",
+  "name": "wemo-design-system-mqrn5hfn",
+  "title": "WeMo Design System",
+  "version": "0.1.0",
+  "description": "> **Claude Design Package** — The shared visual language for the **WeMo NexGen Platform**: WeMo's scooter-sharing super-app, dashboards, and web properties. Components are based on **Ant Design**, retuned to WeMo's brand",
+  "od": {
+    "kind": "skill",
+    "taskKind": "new-generation",
+    "context": {
+      "skills": [
+        {
+          "path": "./SKILL.md"
+        }
+      ]
+    },
+    "capabilities": [
+      "prompt:inject"
+    ]
+  }
+}
